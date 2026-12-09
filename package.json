@@ -1,6 +1,6 @@
 {
     "name": "@valkyrjaio/application",
-    "version": "26.6.108",
+    "version": "26.6.109",
     "license": "MIT",
     "type": "module",
     "dependencies": {

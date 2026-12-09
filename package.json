@@ -4,10 +4,10 @@
     "license": "MIT",
     "type": "module",
     "dependencies": {
-        "@valkyrjaio/valkyrja": "^26.9.23"
+        "@valkyrjaio/valkyrja": "^26.9.24"
     },
     "devDependencies": {
-        "@valkyrjaio/sindri": "^26.6.99",
+        "@valkyrjaio/sindri": "^26.6.100",
         "tsx": "^4.23.15"
     },
     "scripts": {

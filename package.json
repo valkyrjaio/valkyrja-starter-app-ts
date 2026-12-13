@@ -8,7 +8,7 @@
     },
     "devDependencies": {
         "@valkyrjaio/sindri": "^26.6.103",
-        "tsx": "^4.23.15"
+        "tsx": "^4.23.16"
     },
     "scripts": {
         "postinstall": "node scripts/copy-example-files.mjs",

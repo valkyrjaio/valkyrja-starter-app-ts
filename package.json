@@ -7,7 +7,7 @@
         "@valkyrjaio/valkyrja": "^26.9.29"
     },
     "devDependencies": {
-        "@valkyrjaio/sindri": "^26.6.106",
+        "@valkyrjaio/sindri": "^26.6.107",
         "tsx": "^4.23.16"
     },
     "scripts": {

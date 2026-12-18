@@ -128,7 +128,7 @@ npm run vitest
 
 ## Documentation
 
-Full Valkyrja [documentation][docs url] is available on the Valkyrja website.
+Read the Valkyrja documentation online at [docs.valkyrja.io][docs url].
 
 For starter-specific questions, open an issue on this repository. For framework
 questions, open an issue on the
@@ -149,7 +149,7 @@ under the [MIT license][MIT license url]. See [`LICENSE.md`](./LICENSE.md).
 [Valkyrja url]: https://valkyrja.io
 [framework url]: https://github.com/valkyrjaio/valkyrja-ts
 [sindri url]: https://github.com/valkyrjaio/sindri-ts
-[docs url]: https://valkyrja.io
+[docs url]: https://docs.valkyrja.io
 [contributing url]: https://github.com/valkyrjaio/.github/blob/26.x/CONTRIBUTING.md
 [vocabulary url]: https://github.com/valkyrjaio/.github/blob/26.x/VOCABULARY.md
 [MIT license url]: https://opensource.org/licenses/MIT

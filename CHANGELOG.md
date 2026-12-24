@@ -1,6 +1,11 @@
 # Release Notes for 26.x
 
-## [Unreleased](https://github.com/valkyrjaio/valkyrja-starter-app-ts/compare/v26.6.123...26.x)
+## [Unreleased](https://github.com/valkyrjaio/valkyrja-starter-app-ts/compare/v26.6.124...26.x)
+
+## [v26.6.124](https://github.com/valkyrjaio/valkyrja-starter-app-ts/compare/v26.6.123...v26.6.124) - 2026-12-24
+
+* [Dependency] build: Update npm dependencies by [@valkyrja-volundr](https://github.com/valkyrja-volundr)[bot] in https://github.com/valkyrjaio/valkyrja-starter-app-ts/pull/448
+* [Dependency] build: Update npm dependencies by [@valkyrja-volundr](https://github.com/valkyrja-volundr)[bot] in https://github.com/valkyrjaio/valkyrja-starter-app-ts/pull/449
 
 ## [v26.6.123](https://github.com/valkyrjaio/valkyrja-starter-app-ts/compare/v26.6.122...v26.6.123) - 2026-12-23
 

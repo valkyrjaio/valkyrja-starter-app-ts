@@ -8,7 +8,7 @@
     },
     "devDependencies": {
         "@valkyrjaio/sindri": "git+https://github.com/valkyrjaio/sindri-ts.git#master",
-        "tsx": "^4.23.16"
+        "tsx": "^4.23.18"
     },
     "scripts": {
         "postinstall": "node scripts/copy-example-files.mjs",

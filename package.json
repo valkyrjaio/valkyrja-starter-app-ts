@@ -4,10 +4,10 @@
     "license": "MIT",
     "type": "module",
     "dependencies": {
-        "@valkyrjaio/valkyrja": "github:valkyrjaio/valkyrja-ts#master"
+        "@valkyrjaio/valkyrja": "git+https://github.com/valkyrjaio/valkyrja-ts.git#master"
     },
     "devDependencies": {
-        "@valkyrjaio/sindri": "github:valkyrjaio/sindri-ts#master",
+        "@valkyrjaio/sindri": "git+https://github.com/valkyrjaio/sindri-ts.git#master",
         "tsx": "^4.23.16"
     },
     "scripts": {

@@ -47,5 +47,8 @@
         "root-and-suggested-outdated-check": "cd .github/ci/root-and-suggested && npm install && npm outdated",
         "root-and-suggested-outdated-check-major-release": "cd .github/ci/root-and-suggested && npm install && npm outdated",
         "root-and-suggested-npm-update": "cd .github/ci/root-and-suggested && npm update"
+    },
+    "engines": {
+        "node": ">=24.13"
     }
 }
